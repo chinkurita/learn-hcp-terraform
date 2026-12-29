@@ -15,3 +15,8 @@ output "instance_ami" {
     description = "ami of the instance"
     value = aws_instance.app_server.ami
 }
+
+output "private_ip" {
+  description = "private ip of instance"
+  value = aws_instance.app_server.private_ip
+}
